@@ -135,6 +135,11 @@ jobs:
             backend: jax
             extras: jax,vector
           - os: ubuntu-26.04
+            python-version: "3.14"
+            backend: tensorflow
+            extras: all
+            eager: 1
+          - os: ubuntu-26.04
             python-version: "3.15"
             backend: numpy
             extras: vector
@@ -157,6 +162,11 @@ jobs:
             extras: jax,vector
           - os: windows-latest
             python-version: "3.13"
+            backend: tensorflow
+            extras: all
+            eager: 0
+          - os: windows-latest
+            python-version: "3.14"
             backend: tensorflow
             extras: all
             eager: 0
