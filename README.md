@@ -9,6 +9,7 @@
 [![Documentation Status](https://app.readthedocs.org/projects/phasespace/badge/?version=stable)](https://phasespace.readthedocs.io/en/stable)
 [![Gitter chat](https://badges.gitter.im/zfit/phasespace.svg)](https://app.gitter.im/#/room/#zfit_phasespace:gitter.im)
 [![PyPI version](https://badge.fury.io/py/phasespace.svg)](https://badge.fury.io/py/phasespace)
+[![conda-forge](https://img.shields.io/conda/vn/conda-forge/phasespace.svg)](https://anaconda.org/conda-forge/phasespace)
 
 Python implementation of the Raubold and Lynch method for *n*-body events with support for multiple computational backends (TensorFlow, NumPy, JAX).
 
@@ -61,6 +62,12 @@ The default installation only depends on NumPy. TensorFlow and JAX support are a
 ```shell
 pip install "phasespace[tf]"
 pip install "phasespace[jax]"
+```
+
+phasespace is also available on [conda-forge](https://anaconda.org/conda-forge/phasespace). The conda package includes TensorFlow, Particle, DecayLanguage and Vector, but not JAX or zfit:
+
+```shell
+conda install -c conda-forge phasespace
 ```
 
 ## Backend Selection
