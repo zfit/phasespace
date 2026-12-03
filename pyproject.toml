@@ -39,14 +39,12 @@ content-type = "text/markdown"
 
 [project.optional-dependencies]
 jax = ["jax>=0.4.18"]
-tf = [
-    "tensorflow >=2.19.0",
-    "tensorflow_probability >=0.25.0",
-]
+tf = ["tensorflow >=2.19.0"]
 tensorflow = ["phasespace[tf]"]
 fromdecay = [
     "phasespace[tf]",
     "particle >= 0.25.0",
+    "setuptools", # provides distutils for tensorflow-probability (via zfit) on Python >=3.12
     "zfit >=0.12.0",
     "zfit-physics >= 0.6",
     "decaylanguage >= 0.19.0", # not required but everyone using this feature will likely use DecayLanguage
@@ -67,6 +65,7 @@ test = [
     "pytest",
     "pytest-xdist",
     "scipy",
+    "tensorflow_probability >=0.25.0",
     "uproot>=5.5.0",
     "wget",
 ]
